@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Facials | Rutanvini Beauty Care</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      background: linear-gradient(180deg, #fff0f6, #ffe4ec);
+      color: #741a42;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    /* Header with nav */
+    header.site-header {
+      width: 100%;
+      background-color: #d63384;
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-sizing: border-box;
+    }
+    header.site-header .logo {
+      font-size: 26px;
+      font-weight: bold;
+    }
+    header.site-header nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 16px;
+      transition: color 0.3s ease;
+    }
+    header.site-header nav a:hover {
+      color: #ffd1ec;
+    }
+
+    /* Page title section */
+    section.page-header {
+      text-align: center;
+      margin: 40px 20px 20px;
+    }
+    section.page-header h1 {
+      margin: 0;
+      font-size: clamp(28px, 5vw, 40px);
+    }
+    section.page-header p {
+      margin: 8px 0 0;
+      font-size: 16px;
+      color: #7a3557;
+    }
+
+    .wrapper {
+      max-width: 1100px;
+      margin: 0 auto 40px;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      box-sizing: border-box;
+      flex-grow: 1;
+    }
+    .card {
+      background: #ffffffcc;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(255,79,148,0.2);
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+      position: relative;
+    }
+    .card:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 15px 25px rgba(255,79,148,0.35);
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      transition: transform 0.3s;
+    }
+    .card:hover img {
+      transform: scale(1.05);
+    }
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(255, 79, 148, 0.6);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 600;
+      opacity: 0;
+      transition: opacity 0.3s;
+      border-radius: 20px;
+      text-align: center;
+      padding: 10px;
+    }
+    .card:hover .overlay {
+      opacity: 1;
+    }
+    .overlay span {
+      font-size: 14px;
+      font-weight: 400;
+      margin-top: 6px;
+    }
+    .card-content {
+      padding: 16px;
+    }
+    .card-content h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+      color: #741a42;
+    }
+    .card-content p {
+      margin: 0;
+      font-size: 14px;
+      color: #555;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #8a4665;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header with nav -->
+  <header class="site-header">
+    <div class="logo">Rutanvini</div>
+    <nav>
+      <a href="about.html">About Us</a>
+      <a href="course.html">Our Courses</a>
+      <a href="gform.html">Book Appointment</a>
+    </nav>
+  </header>
+
+  <!-- Page title section -->
+  <section class="page-header">
+    <h1>Facials</h1>
+    <p>Explore our facial treatments at Rutanvini Beauty Care</p>
+  </section>
+
+  <main class="wrapper">
+    <div class="card">
+      <img src="hydrating1.jpg" alt="Hydrating Facial" />
+      <div class="overlay">Hydrating Facial<br /><span>Moisturizes and nourishes skin</span></div>
+      <div class="card-content">
+        <h3>Hydrating Facial</h3>
+        <p>Replenish moisture and hydration for dry, dull skin.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="anti_aging.webp" alt="Anti-Aging Facial" />
+      <div class="overlay">Anti-Aging Facial<br /><span>Reduces fine lines and wrinkles</span></div>
+      <div class="card-content">
+        <h3>Anti-Aging Facial</h3>
+        <p>Target fine lines and wrinkles for youthful skin.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="brightening.png" alt="Brightening Facial" />
+      <div class="overlay">Brightening Facial<br /><span>Enhances skin radiance and glow</span></div>
+      <div class="card-content">
+        <h3>Brightening Facial</h3>
+        <p>Revitalize dull skin and achieve a natural glow.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="deep cleansing.jpg" alt="Deep Cleansing Facial" />
+      <div class="overlay">Deep Cleansing Facial<br /><span>Removes impurities and unclogs pores</span></div>
+      <div class="card-content">
+        <h3>Deep Cleansing Facial</h3>
+        <p>Detoxifies and purifies skin for a refreshed look.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="relaxing.jpg" alt="Relaxing Facial" />
+      <div class="overlay">Relaxing Facial<br /><span>Relieves stress and rejuvenates skin</span></div>
+      <div class="card-content">
+        <h3>Relaxing Facial</h3>
+        <p>Calming facial treatments to soothe and refresh the skin.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>© <span id="year"></span> Rutanvini Beauty Care. All rights reserved.</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

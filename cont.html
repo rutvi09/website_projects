@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book Appointment - Rutanvini Beauty Care</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      background: #ffe6f0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      min-height: 100vh;
+    }
+
+    /* Header Styles */
+    header {
+      width: 100%;
+      background-color: #d63384;
+      color: white;
+      padding: 30px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 30px;
+      font-weight: bolder;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 30px;
+      font-size: 20px;
+      font-weight:bolder
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffd1ec;
+    }
+
+    /* Main content styles */
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 50px 20px;
+    }
+
+    h1 {
+      color: #d63384;
+      margin-bottom: 30px;
+    }
+
+    a.book-btn {
+      background-color: #d63384;
+      color: white;
+      padding: 15px 35px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 30px;
+      transition: background-color 0.3s ease;
+    }
+
+    a.book-btn:hover {
+      background-color: #b0266d;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <div class="logo">Rutanvini</div>
+    <nav>
+      <a href="about.html">About Us</a>
+      <a href="course.html">Our Courses</a>
+      <a href="gform.html">Book Appointment</a>
+    </nav>
+  </header>
+
+  <!-- Main Booking Section -->
+  <main>
+    <h1>Book Your Appointment</h1>
+    <a class="book-btn" href="iframe.html" target="_blank" rel="noopener noreferrer">
+      Click Here to Book Now
+    </a>
+  </main>
+
+</body>
+</html>

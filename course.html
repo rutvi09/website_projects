@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses - Rutanvini Beauty Care</title>
+  <style>
+    body {
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+    }
+
+    /* Sticky Header */
+    .main-header {
+      background-color: #d63384;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      color: white;
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 1.1rem;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #ffd9ec;
+    }
+
+    main {
+      padding: 30px;
+      min-height: 400px;
+    }
+
+    .course-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .course {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+      width: 280px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .course:hover {
+      transform: translateY(-5px);
+    }
+
+    .course img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+
+    .course h3 {
+      margin: 10px 0;
+      color: #d63384;
+    }
+
+    .course p {
+      font-size: 14px;
+      color: #444;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 15px;
+      margin-top: 10px;
+      background: #d63384;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #e478b0;
+    }
+
+    footer {
+      background-color:whitesmoke;
+      color: black;
+      text-align: left;
+      padding: 25px;
+      width: 100%;
+    }
+
+    /* Modal styles */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      justify-content: center;
+      align-items: center;
+    }
+
+    .modal-content {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 80%;
+      max-width: 600px;
+      text-align: left;
+      position: relative;
+    }
+
+    .modal-content h2 {
+      color: #f293c4;
+    }
+
+    .close {
+      position: absolute;
+      right: 15px;
+      top: 10px;
+      font-size: 20px;
+      cursor: pointer;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="main-header">
+    <div class="logo">Rutanvini</div>
+    <nav class="nav-links">
+      <a href="about.html">About Us</a>
+      <a href="course.html">Our Courses</a>
+      <a href="gform.html">Book Appointment</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <h2 style="text-align:center; margin-bottom:20px;">Our Professional Beauty Courses</h2>
+    <p style="text-align:center; max-width:700px; margin:0 auto 30px auto;">
+      At Rutanvini Beauty Care, we provide hands-on training with expert guidance.  
+      Whether you are a beginner or looking to advance your skills, our courses will help you build a strong career in the beauty industry.  
+    </p>
+
+    <div class="course-container">
+      <!-- Course 1 -->
+      <div class="course">
+        <img src="img_1.webp" alt="Makeup Course">
+        <h3>Professional Makeup</h3>
+        <p>Learn bridal, party, and HD makeup techniques. Duration: 3 Months</p>
+        <button class="btn" onclick="openModal('makeup')">View Details</button>
+      </div>
+
+      <!-- Course 2 -->
+      <div class="course">
+        <img src="img_2.webp" alt="Facial Course">
+        <h3>Facial & Skin Care</h3>
+        <p>Master different facial treatments & skin therapies. Duration: 2 Months</p>
+        <button class="btn" onclick="openModal('facial')">View Details</button>
+      </div>
+
+      <!-- Course 3 -->
+      <div class="course">
+        <img src="img_4.avif" alt="Hair Styling Course">
+        <h3>Hair Styling</h3>
+        <p>From cutting to advanced hair styling and treatments. Duration: 4 Months</p>
+        <button class="btn" onclick="openModal('hair')">View Details</button>
+      </div>
+
+      <!-- Course 4 -->
+      <div class="course">
+        <img src="img_3.jpg" alt="Eyebrow Course">
+        <h3>Eyebrow & Lash Art</h3>
+        <p>Perfect your eyebrow shaping, tinting & lash extensions. Duration: 1 Month</p>
+        <button class="btn" onclick="openModal('brows')">View Details</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modals -->
+  <div id="makeup" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('makeup')">&times;</span>
+      <h2>Professional Makeup Course</h2>
+      <p><b>Duration:</b> 3 Months</p>
+      <p><b>Highlights:</b> Bridal makeup, HD makeup, Party looks, Product knowledge, Practical sessions.</p>
+      <p><b>Eligibility:</b> Open for beginners and professionals.</p>
+      <p><b>Career Scope:</b> Work as a freelance MUA or with salons/brands.</p>
+    </div>
+  </div>
+
+  <div id="facial" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('facial')">&times;</span>
+      <h2>Facial & Skin Care</h2>
+      <p><b>Duration:</b> 2 Months</p>
+      <p><b>Highlights:</b> Basic to advanced facials, Skin analysis, Acne & anti-aging treatments, Use of modern tools.</p>
+      <p><b>Eligibility:</b> Anyone interested in skin care.</p>
+      <p><b>Career Scope:</b> Skin specialist in salons or open your own clinic.</p>
+    </div>
+  </div>
+
+  <div id="hair" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('hair')">&times;</span>
+      <h2>Hair Styling Course</h2>
+      <p><b>Duration:</b> 4 Months</p>
+      <p><b>Highlights:</b> Hair cutting, Color, Styling, Treatments, Straightening, Curling, Bridal hairstyles.</p>
+      <p><b>Eligibility:</b> No prior experience needed.</p>
+      <p><b>Career Scope:</b> Become a hair stylist in top salons or freelance.</p>
+    </div>
+  </div>
+
+  <div id="brows" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('brows')">&times;</span>
+      <h2>Eyebrow & Lash Art</h2>
+      <p><b>Duration:</b> 1 Month</p>
+      <p><b>Highlights:</b> Eyebrow shaping, Tinting, Lash extensions, Advanced styling methods.</p>
+      <p><b>Eligibility:</b> Open for all.</p>
+      <p><b>Career Scope:</b> Specialist in brows & lashes with high demand in bridal & fashion industry.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p> &copy;2025 Rutanvini Beauty Care | All Rights Reserved</p>
+    </footer>
+
+    <script>
+        function openModal(id) {
+            document.getElementById(id).style.display = "flex";
+        }
+        function closeModal(id) {
+            document.getElementById(id).style.display = "none";
+        }
+    </script>
+</body>  
+</html>
